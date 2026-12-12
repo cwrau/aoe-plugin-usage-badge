@@ -4,7 +4,7 @@ name: PR Title Check
 # commit subject git-cliff consumes for CHANGELOG.md. Mirrors the AoE core check.
 
 on:
-  pull_request_target:
+  pull_request:
     types:
       - opened
       - edited
